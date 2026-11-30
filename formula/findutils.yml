@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
-version: 4.10.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.11.20/findutils-4.10.0-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 0bdff50850e72e8aeb49c0da4a20effb9a7a7bba0ca08a3932091e51af6191f8
+version: 4.11.0 
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.11.30/findutils-4.11.0-netbsd-11.1-amd64.release.tar.xz 
+bin-sha: 14a2d4f8953e4036ff90e97cb8521a8f1e59bd6783e480077afd18b8e7eeb1d6
