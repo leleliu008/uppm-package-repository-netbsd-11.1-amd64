@@ -1,5 +1,5 @@
 summary: Utility for directing compilation
 webpage: https://www.gnu.org/software/make
 version: 4.4.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.11.30/gmake-4.4.1-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: e5c152b04ce1fae37b11d0668ddf94bbf4cc4c920454473c306a88276a475872
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/gmake-4.4.1-netbsd-11.1-amd64.release.tar.xz 
+bin-sha: 1b37461f2d78e5792e6739327ff430958fc62f7fbaad7e54d9c573a553775f72

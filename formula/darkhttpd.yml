@@ -1,5 +1,5 @@
 summary: A small static web server without CGI
 webpage: https://unix4lyfe.org/darkhttpd/
 version: 1.17 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.11.30/darkhttpd-1.17-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: db94f65bc7baccd405f42335fb0a4025949a802d150b0c0db5f61f5ba559cd5a
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/darkhttpd-1.17-netbsd-11.1-amd64.release.tar.xz 
+bin-sha: 2049ae2bf08be3387522bc7b23d9289fb049d83730b6307c99f627f71815a5bd

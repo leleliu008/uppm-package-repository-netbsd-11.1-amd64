@@ -1,5 +1,5 @@
 summary: base16 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.11.30 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.11.30/base16-2026.11.30-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 717c05673b6fa723896ed314b41d7755f9a9c332660e83b8b44c54af67a1a796
+version: 2026.12.07 
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/base16-2026.12.07-netbsd-11.1-amd64.release.tar.xz 
+bin-sha: 38a25aafa82425fb681bc79a2f90d53eac019a27d5343cd7ca75c803e74cf3dc
