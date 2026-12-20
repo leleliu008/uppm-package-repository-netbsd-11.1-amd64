@@ -1,5 +1,5 @@
 summary: A command-line tool for generating documentation from annotated programming language source files
 webpage: https://www.doxygen.nl/
-version: 1.18.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/doxygen-1.18.0-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 25b03b93f4f4f76f5652629d85d9027bd0397eea7d48667c9a958276b4a0e9c8
+version: 1.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/doxygen-1.18.0-netbsd-11.1-amd64.release.tar.xz
+bin-sha: d8a0690fc51da9ea478bd5d5d77b553a7d6dd72ba8c5f8cf477870cbb0606ec8

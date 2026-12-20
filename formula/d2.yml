@@ -1,5 +1,5 @@
 summary: A modern diagram scripting language that turns text to diagrams
 webpage: https://github.com/d2lang/d2
-version: 0.10.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/d2-0.10.1-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 9691715cc96ec53a6fa6b28ee3b5417c94d030e274a6330d55e0c7bcd89d0347
+version: 0.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/d2-0.11.0-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 9aafd175c8dc3b43d3772b8f22c38e5319366f78eaf68c39f9ec245ac7f26a09

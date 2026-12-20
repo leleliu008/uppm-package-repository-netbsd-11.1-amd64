@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
-version: 3.12 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/diffutils-3.12-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 604a098b51f6efdd3549ddaf324702131282febcf7f6bf81c5b9a2ae239e2654
+version: 3.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/diffutils-3.12-netbsd-11.1-amd64.release.tar.xz
+bin-sha: b9b279d92c780796d9d197adc83000df9111c6a02c43ee952f00c27f8108763e

@@ -1,5 +1,5 @@
 summary: Banner-like program prints strings as ASCII art
 webpage: https://www.figlet.org/
-version: 2.2.5 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/figlet-2.2.5-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 85c6988dec2973df09f039951abec4598e044f5eddcae34ccad4c0a11874b13c
+version: 2.2.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/figlet-2.2.5-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 7d9de27bb09b82bb25abbf9eb445c2c853e966febd44a0b23e18b4e0157fe174

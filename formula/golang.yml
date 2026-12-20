@@ -1,5 +1,5 @@
 summary: Open source programming language to build simple/reliable/efficient software
 webpage: https://go.dev/
-version: 1.23.7 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/golang-1.23.7-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: 7de5d9e733307217b394aa9cd4e7c84d7e27fcdadb3aa47ab8434d7e648ee86e
+version: 1.23.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/golang-1.23.7-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 33bc7d3fd9e7769019135c6b57a1b755bdd7027eef7437a9151d9ff083ef6395

@@ -1,5 +1,5 @@
 summary: A shell extension to navigate your filesystem faster
 webpage: https://github.com/ajeetdsouza/zoxide
-version: 0.10.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/zoxide-0.10.0-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: c7622a2eb4ae797d998ab6c0d3eaa2770e18b69ae41d9d54a81e22fcdb7f456a
+version: 0.10.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/zoxide-0.10.0-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 53a495b6dbc726eb4bdc2595c681ced0264b879507304f64fc8e6c113c6b8dbb

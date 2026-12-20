@@ -1,5 +1,5 @@
 summary: Rainbows and unicorns in your console
 webpage: https://github.com/jaseg/lolcat
-version: 1.4 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.09/lolcat-1.4-netbsd-11.1-amd64.release.tar.xz 
-bin-sha: c3d1d5c4d7495b6a8e02b10fc924f0d14cb9bf4808007bee85bb2aa0cf39e780
+version: 1.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.20/lolcat-1.4-netbsd-11.1-amd64.release.tar.xz
+bin-sha: d1dd902e51dc30b165b51d05ddd844991f9a64d273dc7a04744c9f7138dda8e1
