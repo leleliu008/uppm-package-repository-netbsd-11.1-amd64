@@ -1,5 +1,5 @@
 summary: A command-line tool for generating scripting interfaces to C/C++ code
 webpage: https://www.swig.org/
-version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.26/swig-4.4.1-netbsd-11.1-amd64.release.tar.xz
-bin-sha: cd338b786e71e79d4aeb8e0a79c4b80be19768036986070a87d78cba414de632
+version: 4.5.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2027.01.02/swig-4.5.1-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 4cf87fdedd1e53dfc464dcc35b10814d66dc3306481f3fe40f17ef7e27810bec

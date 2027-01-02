@@ -1,5 +1,5 @@
 summary: GNU version of the tar archiving utility
 webpage: https://www.gnu.org/software/tar
 version: 1.35
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2026.12.26/gtar-1.35-netbsd-11.1-amd64.release.tar.xz
-bin-sha: fecbe2b48a474f10217dcce9554379347b6103c304f200bc077525528427578d
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-11.1-amd64/releases/download/2027.01.02/gtar-1.35-netbsd-11.1-amd64.release.tar.xz
+bin-sha: 17a6e42af864803aa41ea6d7c7c9cf6ae2e892c8b9c83a22e206e664367b14fa
